@@ -2,6 +2,15 @@
 
 A web framework that brings the NativeScript development experience to web applications. Build web apps using familiar NativeScript XML syntax with JavaScript code-behind files.
 
+The Aim of this project is to develop a POC to use the existing NativeScript XML and Javascript (For now) to be implemented in the Web and shortly as a Compiled Binary.
+
+Various options were considered as part of the POC mainly Language agnostic suport with intensive JS and HTML Transiping, which is an enourmous task to complete the remaining 20% for full compatibility.
+
+Its derived from an old project that achived a similar result back in 2018, this tim e with accelerated development.
+
+Please send me an email for Ideas and improvements: gunesh.raj@gmail.com
+
+
 ## Features
 
 - **XML-based UI Templating**: Write UI using NativeScript's XML syntax
