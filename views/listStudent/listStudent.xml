@@ -1,0 +1,30 @@
+<Page>
+  <ActionBar title="{{ pageTitle }}" />
+  <StackLayout class="p-20">
+    <Label text="{{ subtitle }}" class="h2" />
+
+    <StackLayout class="search-section">
+      <SearchBar hint="Search students..." class="search-bar" />
+    </StackLayout>
+
+    <Label text="{{ studentCount }}" class="student-count" />
+
+    <ListView items="{{ students }}" class="list-group">
+      <ListView.itemTemplate>
+        <StackLayout class="list-item">
+          <Label text="{{ name }}" class="student-name" />
+          <Label text="{{ email }}" class="student-email" />
+          <Label text="{{ grade }}" class="student-grade" />
+        </StackLayout>
+      </ListView.itemTemplate>
+    </ListView>
+
+    <StackLayout class="actions">
+      <Button text="Add New Student" tap="{{ onAddStudent }}" class="btn-primary" />
+      <Button text="Refresh List" tap="{{ onRefreshList }}" class="btn-secondary" />
+      <Button text="Back to Home" tap="{{ onBackToHome }}" class="btn-link" />
+    </StackLayout>
+
+    <Label text="{{ statusMessage }}" class="status-message" />
+  </StackLayout>
+</Page>

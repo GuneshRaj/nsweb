@@ -1,0 +1,10 @@
+<Page>
+  <ActionBar title="Counter App" />
+  <StackLayout class="p-20">
+    <Label text="Simple Counter Demo" class="h1 text-center" />
+    <Label text="{{ counterValue }}" class="h2 text-center" />
+    <Button text="Increment" tap="{{ onIncrement }}" class="btn-primary" />
+    <Button text="Decrement" tap="{{ onDecrement }}" class="btn-secondary" />
+    <Button text="Reset" tap="{{ onReset }}" class="btn-link" />
+  </StackLayout>
+</Page>

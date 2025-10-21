@@ -1,0 +1,344 @@
+/* NSWeb Framework - Default Styles */
+
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f5f5f5;
+}
+
+/* Page Container */
+.ns-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Action Bar */
+.ns-action-bar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.ns-action-bar-title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Stack Layout */
+.ns-stack-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ns-stack-layout.p-20 {
+  padding: 1.25rem;
+}
+
+/* Grid Layout */
+.ns-grid-layout {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Flexbox Layout */
+.ns-flexbox-layout {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Labels */
+.ns-label {
+  display: block;
+  color: #333;
+}
+
+.ns-label.h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 1rem 0;
+  color: #667eea;
+}
+
+.ns-label.h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0.75rem 0;
+  color: #555;
+}
+
+.ns-label.h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.ns-label.text-center {
+  text-align: center;
+}
+
+/* Buttons */
+.ns-button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  display: inline-block;
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+.ns-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.ns-button:active {
+  transform: translateY(0);
+}
+
+.ns-button.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.ns-button.btn-primary:hover {
+  background: linear-gradient(135deg, #5568d3 0%, #65408b 100%);
+}
+
+.ns-button.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.ns-button.btn-secondary:hover {
+  background-color: #5a6268;
+}
+
+.ns-button.btn-link {
+  background-color: transparent;
+  color: #667eea;
+  border: 1px solid #667eea;
+}
+
+.ns-button.btn-link:hover {
+  background-color: #667eea;
+  color: white;
+}
+
+/* Text Fields */
+.ns-text-field,
+.ns-text-view,
+.ns-search-bar {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+  background-color: white;
+}
+
+.ns-text-field:focus,
+.ns-text-view:focus,
+.ns-search-bar:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.ns-text-view {
+  min-height: 100px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+/* ListView */
+.ns-list-view {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.ns-list-view-item {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s ease;
+}
+
+.ns-list-view-item:last-child {
+  border-bottom: none;
+}
+
+.ns-list-view-item:hover {
+  background-color: #f8f9fa;
+}
+
+.ns-list-view-item .ns-stack-layout {
+  gap: 0.25rem;
+}
+
+/* Card Style */
+.card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin: 0.5rem 0;
+}
+
+/* Info Section */
+.info {
+  background-color: #e7f3ff;
+  border-left: 4px solid #667eea;
+  padding: 1rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+}
+
+/* Search Section */
+.search-section {
+  margin: 1rem 0;
+}
+
+/* Student List Specific Styles */
+.student-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.student-email {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.student-grade {
+  color: #667eea;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.student-count {
+  font-weight: 600;
+  color: #667eea;
+  margin: 0.5rem 0;
+}
+
+/* Actions Section */
+.actions {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 2px solid #eee;
+}
+
+/* Status Message */
+.status-message {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  margin-top: 1rem;
+  padding: 0.5rem;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+/* Scroll View */
+.ns-scroll-view {
+  overflow: auto;
+  max-height: 100%;
+}
+
+/* Image */
+.ns-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Switch */
+.ns-switch {
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ns-action-bar-title {
+    font-size: 1.25rem;
+  }
+
+  .ns-label.h1 {
+    font-size: 1.75rem;
+  }
+
+  .ns-label.h2 {
+    font-size: 1.25rem;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+}
+
+/* Utility Classes */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.m-0 { margin: 0; }
+.m-1 { margin: 0.5rem; }
+.m-2 { margin: 1rem; }
+.m-3 { margin: 1.5rem; }
+
+.p-0 { padding: 0; }
+.p-1 { padding: 0.5rem; }
+.p-2 { padding: 1rem; }
+.p-3 { padding: 1.5rem; }
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ns-page {
+  animation: fadeIn 0.3s ease;
+}

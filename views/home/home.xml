@@ -1,0 +1,24 @@
+<Page>
+  <ActionBar title="{{ pageTitle }}" />
+  <StackLayout class="p-20">
+    <Label text="{{ welcomeMessage }}" class="h1 text-center" />
+    <Label text="{{ description }}" class="text-center" />
+
+    <StackLayout class="card">
+      <Label text="Counter Demo" class="h2" />
+      <Label text="{{ counterMessage }}" />
+      <Button text="Increment Counter" tap="{{ onIncrementCounter }}" class="btn-primary" />
+    </StackLayout>
+
+    <StackLayout class="card">
+      <Label text="Navigation" class="h2" />
+      <Label text="View sample pages:" />
+      <Button text="View Student List" tap="{{ onNavigateToStudents }}" class="btn-secondary" />
+    </StackLayout>
+
+    <StackLayout class="info">
+      <Label text="Framework Info" class="h3" />
+      <Label text="{{ frameworkInfo }}" />
+    </StackLayout>
+  </StackLayout>
+</Page>

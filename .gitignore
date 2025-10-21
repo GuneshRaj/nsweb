@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
+.claude
+IMPLEMENTATION_SUMMARY.md
+PHP_APPROACH.md
+PHP_TRANSPILATION_DEEP_DIVE.md
+PRD.md
